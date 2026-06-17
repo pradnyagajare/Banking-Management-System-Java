@@ -1,0 +1,9 @@
+Deposit | Acc:1234 | Amount:500.0
+Withdraw | Acc:1234 | Amount:500.0
+Withdraw | Acc:1234 | Amount:200.0
+Transfer | From:1234 To:12 Amount:300.0
+Deposit | Acc:12 | Amount:4560.0
+Withdraw | Acc:12 | Amount:4560.0
+Transfer | From:56 To:12 Amount:1500.0
+2026-06-17T14:45:30.808006700 | Transfer | From:56 To:12 Amount:500.0
+2026-06-17T14:47:49.208984800 | Withdraw | Acc:56 | Amount:30.0
